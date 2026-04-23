@@ -1,4 +1,4 @@
-# Hi, I'm Akash (KITTY) 👋
+# Hi, I'm Akash
 
 ### 👨‍💻 Software Engineer &  Developer
 **4 years of professional experience** specializing in backend logic, server optimization, and systems.
